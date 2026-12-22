@@ -4,7 +4,7 @@ namespace DocuMind.Api.Models
 {
     public class Document
     {
-        public Guid Id { get; set; } = new Guid();
+        public Guid Id { get; set; } = Guid.NewGuid();
         
         public String FileName { get; set; } = String.Empty;
 
